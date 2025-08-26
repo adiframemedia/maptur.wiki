@@ -18,7 +18,7 @@ Maptur brings powerful mapping capabilities directly into your Blender workflow,
 Getting Help
 
 * Portal: [Maptur Account Portal](https://maptur.adiframemedia.com/portal)
-* Support: [Adiframe Media Support](https://maptur.adiframemedia.com/portal)
+* Support: [Adiframe Media Support](https://adiframemedia.com/support)
 * Issues: Report bugs via GitHub Issues
 
 ### License
