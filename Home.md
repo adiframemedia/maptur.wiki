@@ -4,7 +4,7 @@ Welcome to the official Maptur documentation.
 
 This documentation contains information about the free and paid version of maptur. Please locate the Maptur Free Script Guide if you are in interested in learning more about how to use this script.
 
-* [Installation Guide](https://github.com/adiframemedia/maptur/wiki/Installation)
+* [Installation Guide](https://github.com/adiframemedia/maptur/wiki/Installation-Guide)
 * [Getting Started](https://github.com/adiframemedia/maptur/wiki/Getting-Started)
 * [Features](https://github.com/adiframemedia/maptur/wiki/Features)
 * [Troubleshooting](https://github.com/adiframemedia/maptur/wiki/Troubleshooting)
