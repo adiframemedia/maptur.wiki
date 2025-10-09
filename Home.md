@@ -22,7 +22,7 @@ Getting Help
 * Issues: Report bugs via GitHub Issues
 
 ### License
-Maptur requires an active subscription. Visit the [Maptur Website](https://maptur.natoproductions.com/) to create an account and subscribe.
+Maptur requires an active subscription. Visit the [Maptur Website](https://maptur.adiframemedia.com/) to create an account and subscribe.
 
 
 ***
